@@ -1,0 +1,17 @@
+statistic,value
+training_videos,147047
+training_videos_liked_at_two_times,15328
+span_days_median,1.87
+span_days_p75,5.90
+span_days_p90,12.84
+test_new_pairs,12897
+test_new_video_share,0.8990
+in_catalog_test_pairs,1303
+target_age_share_le_1d,0.1965
+target_age_share_le_3d,0.4282
+target_age_share_le_7d,0.6769
+target_age_share_le_14d,0.7889
+target_age_days_median,3.89
+target_age_days_p75,11.59
+target_age_days_p90,21.27
+same_day_new_share_mean,0.9060

@@ -1,0 +1,11 @@
+archive_size=4.1G
+review_bytes=5341868833
+business_bytes=118863795
+review_lines=6990280
+business_lines=150346
+tip_bytes=180604475
+checkin_bytes=286958945
+tip_lines=908915
+checkin_lines=131930
+first_review_line=complete JSON
+last_review_line=complete JSON

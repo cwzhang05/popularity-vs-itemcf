@@ -1,0 +1,30 @@
+item_popularity	n=158056	total=182382	min=1	p25=1	median=1	p75=1	p90=2	max=23	mean=1.154	stddev=0.557	gini=0.1230
+item_popularity_at_least_1	158056	100.00%
+item_popularity_at_least_3	4557	2.88%
+item_popularity_at_least_5	725	0.46%
+item_popularity_at_least_10	26	0.02%
+item_popularity_at_least_20	2	0.00%
+item_popularity_at_least_50	0	0.00%
+item_popularity_at_least_100	0	0.00%
+time_range	min=1649346279 [2022-04-07 23:44:39 (UTC+8)]	max=1652025124 [2022-05-08 23:52:04 (UTC+8)]
+user_history_length	n=971	total=182382	min=1	p25=10	median=33	p75=109	p90=362	max=9717	mean=187.829	stddev=620.121	gini=0.8108
+user_history_length_at_least_1	971	100.00%
+user_history_length_at_least_3	908	93.51%
+user_history_length_at_least_5	872	89.80%
+user_history_length_at_least_10	748	77.03%
+user_history_length_at_least_20	598	61.59%
+user_history_length_at_least_50	385	39.65%
+user_history_length_at_least_100	256	26.36%
+=== KuaiRandEntityProfile: kuairand/clean/likes ===
+INPUT_LINES	182382
+HEADER_LINES	0
+BAD_LINES	0
+INTERACTIONS	182382
+USERS	971
+ITEMS	158056
+DISTINCT_USER_ITEM_PAIRS	181411
+REPEATED_USER_ITEM_PAIRS	943
+DISTINCT_EVENTS	182382
+DUPLICATE_EVENTS	0
+DENSITY	1.188370e-03 (interactions / (users * items))
+DENSITY_DISTINCT_PAIRS	1.182043e-03

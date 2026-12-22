@@ -1,0 +1,27 @@
+# Raw datasets: download them from the original sources (see README.md)
+KuaiRand-1K/
+KuaiRand-27K/
+yelp_academic_dataset_*.json
+Yelp-JSON*
+ml-32m/
+ml-32m.zip
+Video_Games.jsonl*
+*.tar
+*.tar.gz
+
+# Build outputs and logs of the cluster scripts
+build/
+classes/
+*.class
+*.jar
+logs/
+download/
+run*.log
+
+# Python, operating systems, Office lock files
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+~$*

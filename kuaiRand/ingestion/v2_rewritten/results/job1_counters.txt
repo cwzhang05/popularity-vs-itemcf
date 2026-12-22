@@ -1,0 +1,27 @@
+=== Job 1 counters ===
+TOTAL_LINES	11756076
+HEADER_LINES	3
+MALFORMED_COLUMN_COUNT	0
+DATA_ROWS	11756073
+DATE_LABEL_MISMATCH	83128
+HOURMIN_LABEL_MISMATCH	2056242
+TIME_MS_OUTSIDE_RANGE	0
+MISSING_OR_NON_INTEGER	user_id	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	video_id	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	date	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	hourmin	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	time_ms	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_click	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_like	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_follow	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_comment	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_forward	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_hate	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	long_view	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	play_time_ms	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	duration_ms	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	profile_stay_time	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	comment_stay_time	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_profile_enter	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	is_rand	missing=0	non_integer=0
+MISSING_OR_NON_INTEGER	tab	missing=0	non_integer=0

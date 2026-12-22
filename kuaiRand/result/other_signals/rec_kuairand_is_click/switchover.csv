@@ -1,0 +1,5 @@
+dataset,baseline,metric,switchover_h,first_h_itemcf_mean_higher
+kuairand_is_click,pop_all,ndcg,none,none
+kuairand_is_click,pop_all,recall,none,3
+kuairand_is_click,pop_recent,ndcg,none,none
+kuairand_is_click,pop_recent,recall,none,none

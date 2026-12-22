@@ -1,0 +1,11 @@
+dataset,baseline,metric,switchover_h,first_h_itemcf_mean_higher
+movielens,itemcf_group_gain,ndcg,none,none
+movielens,itemcf_group_gain,recall,none,none
+movielens,itemcf_group_vs_pop_group,ndcg,3,3
+movielens,itemcf_group_vs_pop_group,recall,1,1
+movielens,pop_all,ndcg,3,1
+movielens,pop_all,recall,1,1
+movielens,pop_group,ndcg,1,1
+movielens,pop_group,recall,1,1
+movielens,pop_recent,ndcg,none,none
+movielens,pop_recent,recall,none,none

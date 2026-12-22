@@ -1,0 +1,6 @@
+dataset,interactions,users_eligible,train_items,gini_item_popularity,out_of_catalog_share,recent_window_days,recall_pop_all,recall_pop_recent,recall_itemcf_h1,recall_itemcf_h10,recall_itemcf_best,best_h,ratio_recent_to_all,ratio_itemcf_best_to_all,ratio_itemcf_best_to_recent,itemcf_fallback_slot_share_h1,switchover_vs_pop_all_recall,switchover_vs_pop_recent_recall,source
+amazon,3406091,1811,106411,,0.3872,30,0.0103,0.0577,0.0038,0.0068,0.0072,5,5.61,0.70,0.12,0.1012,none,none,Amazon review/result/
+movielens,15938231,7439,44896,0.9432,0.1585,30,0.0418,0.0887,0.0495,0.0777,0.0777,10,2.12,1.86,0.88,0.0120,1,none,MovieLens/result/
+yelp,4684534,19213,144136,0.7176,0.1186,30,0.0054,0.0066,0.0095,0.0197,0.0197,10,1.22,3.65,2.99,0.0246,1,1,Yelp/csv/
+kuairand,182382,194,147047,0.1179,0.8988,7,0.0045,0.0049,0.0019,0.0018,0.0033,5,1.09,0.73,0.67,0.8374,none,none,kuaiRand/result/
+kuairand27k,5349248,12118,2234821,0.4822,0.6471,7,0.0012,0.0016,0.0008,0.0009,0.0010,3,1.34,0.88,0.65,0.5065,none,none,kuaiRand/result/k27/rec_kuairand27k/

@@ -1,0 +1,41 @@
+dataset,list,rank,item,users,name,city,state
+yelp_window7,all_time,1,_ab50qdWOk0DdB6XOrBitw,5607,Acme Oyster House,New Orleans,LA
+yelp_window7,all_time,2,ac1AeYqs8Z4_e2X5M3if2A,5277,Oceana Grill,New Orleans,LA
+yelp_window7,all_time,3,ytynqOUb3hjKeJfRj5Tshw,5047,Reading Terminal Market,Philadelphia,PA
+yelp_window7,all_time,4,GXFMD0Z4jEVZBCsbPf4CTQ,4938,Hattie B’s Hot Chicken - Nashville,Nashville,TN
+yelp_window7,all_time,5,_C7QiQQc47AOEv4PE3Kong,3759,Commander's Palace,New Orleans,LA
+yelp_window7,all_time,6,oBNrLz4EDhiscSlbOl8uAw,3704,Ruby Slipper - New Orleans,New Orleans,LA
+yelp_window7,all_time,7,GBTPC53ZrG1ZBY3DT8Mbcw,3480,Luke,New Orleans,LA
+yelp_window7,all_time,8,6a4gLLFSgr-Q6CZXDLzBGQ,3380,Cochon,New Orleans,LA
+yelp_window7,all_time,9,I_3LMZ_1m2mzR0oLIOePIg,3353,Pappy's Smokehouse,Saint Louis,MO
+yelp_window7,all_time,10,gTC8IQ_i8zXytWSly3Ttvg,3314,Cochon Butcher,New Orleans,LA
+yelp_window7,all_time,11,VQcCL9PiNL_wkGf-uF3fjg,3262,Royal House,New Orleans,LA
+yelp_window7,all_time,12,yPSejq3_erxo9zdVYTBnZA,3168,Los Agaves,Santa Barbara,CA
+yelp_window7,all_time,13,1b5mnK8bMnnju_cvU65GqQ,2912,Biscuit Love: Gulch,Nashville,TN
+yelp_window7,all_time,14,VVH6k9-ycttH3TV_lk5WfQ,2748,Willie Mae's Scotch House,New Orleans,LA
+yelp_window7,all_time,15,VaO-VW3e1kARkU9bP1E7Fw,2741,Felix's Restaurant & Oyster Bar,New Orleans,LA
+yelp_window7,all_time,16,iSRTaT9WngzB8JJ2YKJUig,2695,Mother's Restaurant,New Orleans,LA
+yelp_window7,all_time,17,ctHjyadbDQAtUFfkcAFEHw,2624,Zahav,Philadelphia,PA
+yelp_window7,all_time,18,qb28j-FNX1_6xm7u372TZA,2528,Gumbo Shop,New Orleans,LA
+yelp_window7,all_time,19,QHWYlmVbLC3K6eglWoHVvA,2378,Datz,Tampa,FL
+yelp_window7,all_time,20,6ajnOk0GcY9xbb5Ocaw8Gw,2289,Barbuzzo,Philadelphia,PA
+yelp_window7,recent_7d,1,1b5mnK8bMnnju_cvU65GqQ,10,Biscuit Love: Gulch,Nashville,TN
+yelp_window7,recent_7d,2,TVO-R_N5CGCNum4-TjrLDA,9,Hawkers Asian Street Food - Nashville,Nashville,TN
+yelp_window7,recent_7d,3,3TNaIkVUKrHzeeWMo9DMkg,8,Empire Pizza & Pub,Tucson,AZ
+yelp_window7,recent_7d,4,skY6r8WAkYqpV7_TxNm23w,8,Boathouse at Hendry's Beach,Santa Barbara,CA
+yelp_window7,recent_7d,5,H96e2s__y-oodr_hkRUQNw,7,Doc Ford’s Rum Bar & Grille,St. Petersburg,FL
+yelp_window7,recent_7d,6,L5LLN0RafiV1Z9cddzvuCw,7,Ulele,Tampa,FL
+yelp_window7,recent_7d,7,0uL-FXY1M2UC12eZcFlTuQ,6,The Hampton Social - Nashville,Nashville,TN
+yelp_window7,recent_7d,8,FEBwxZMEpxRwVXx9Fm0XZw,6,Chad's,Santa Barbara,CA
+yelp_window7,recent_7d,9,H1lSVZSPz-Mz0P3g7o-SYQ,6,Zukku-San Sushi Bar & Grill,Lutz,FL
+yelp_window7,recent_7d,10,K_AkVae9Fdxx-1f7Je6mOQ,6,West End Bistro,St. Louis,MO
+yelp_window7,recent_7d,11,PWWGbkPC_agn-4s1Hv1W5A,6,Handlebar Coffee Roasters,Santa Barbara,CA
+yelp_window7,recent_7d,12,PY9GRfzr4nTZeINf346QOw,6,Peppermill Reno,Reno,NV
+yelp_window7,recent_7d,13,SJIQFKTW6uUsOo29w9IHxw,6,Mambo's,New Orleans,LA
+yelp_window7,recent_7d,14,U3grYFIeu6RgAAQgdriHww,6,Brophy Bros - Santa Barbara,Santa Barbara,CA
+yelp_window7,recent_7d,15,Y5XhrUNuzk8Jfsh7MdMHtQ,6,The Little India Restaurant,Indianapolis,IN
+yelp_window7,recent_7d,16,k7ESc-3Odp6t9-V17YDipA,6,Chuck Lager America's Tavern,Wesley Chapel,FL
+yelp_window7,recent_7d,17,tlmxMUrk9xRvYzH0xo1Olg,6,Kiwami Ramen,Tucson,AZ
+yelp_window7,recent_7d,18,wz8ZPfySQczcPgSyd33-HQ,6,Grand Sierra Resort and Casino,Reno,NV
+yelp_window7,recent_7d,19,ytynqOUb3hjKeJfRj5Tshw,6,Reading Terminal Market,Philadelphia,PA
+yelp_window7,recent_7d,20,-3-6BB10tIWNKGEF0Es2BA,5,The 81 Hong Kong Cafe,Tucson,AZ

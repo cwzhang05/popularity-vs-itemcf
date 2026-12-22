@@ -1,0 +1,41 @@
+dataset,list,rank,item,users,name,city,state,genres
+movielens,all_time,1,318,81256,"Shawshank Redemption, The (1994)",,,Crime
+movielens,all_time,2,296,71451,Pulp Fiction (1994),,,Drama
+movielens,all_time,3,356,67293,Forrest Gump (1994),,,Drama
+movielens,all_time,4,593,65873,"Silence of the Lambs, The (1991)",,,Horror
+movielens,all_time,5,2571,64802,"Matrix, The (1999)",,,Thriller
+movielens,all_time,6,260,59584,Star Wars: Episode IV - A New Hope (1977),,,Action
+movielens,all_time,7,527,55502,Schindler's List (1993),,,Drama
+movielens,all_time,8,2959,54854,Fight Club (1999),,,Crime
+movielens,all_time,9,50,51919,"Usual Suspects, The (1995)",,,Thriller
+movielens,all_time,10,1196,50910,Star Wars: Episode V - The Empire Strikes Back (1980),,,Action
+movielens,all_time,11,858,50052,"Godfather, The (1972)",,,Drama
+movielens,all_time,12,4993,48617,"Lord of the Rings: The Fellowship of the Ring, The (2001)",,,Adventure
+movielens,all_time,13,1198,47488,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),,,Action
+movielens,all_time,14,110,46168,Braveheart (1995),,,Drama
+movielens,all_time,15,2858,45668,American Beauty (1999),,,Romance
+movielens,all_time,16,1210,44565,Star Wars: Episode VI - Return of the Jedi (1983),,,Action
+movielens,all_time,17,589,44476,Terminator 2: Judgment Day (1991),,,Action
+movielens,all_time,18,7153,44323,"Lord of the Rings: The Return of the King, The (2003)",,,Adventure
+movielens,all_time,19,5952,44177,"Lord of the Rings: The Two Towers, The (2002)",,,Fantasy
+movielens,all_time,20,47,43521,Seven (a.k.a. Se7en) (1995),,,Thriller
+movielens,recent_30d,1,79132,371,Inception (2010),,,Drama
+movielens,recent_30d,2,318,341,"Shawshank Redemption, The (1994)",,,Crime
+movielens,recent_30d,3,58559,327,"Dark Knight, The (2008)",,,Drama
+movielens,recent_30d,4,2571,313,"Matrix, The (1999)",,,Thriller
+movielens,recent_30d,5,2959,308,Fight Club (1999),,,Crime
+movielens,recent_30d,6,109487,269,Interstellar (2014),,,Sci-Fi
+movielens,recent_30d,7,7153,268,"Lord of the Rings: The Return of the King, The (2003)",,,Adventure
+movielens,recent_30d,8,207313,266,Knives Out (2019),,,Comedy
+movielens,recent_30d,9,4993,265,"Lord of the Rings: The Fellowship of the Ring, The (2001)",,,Adventure
+movielens,recent_30d,10,296,263,Pulp Fiction (1994),,,Drama
+movielens,recent_30d,11,5952,245,"Lord of the Rings: The Two Towers, The (2002)",,,Fantasy
+movielens,recent_30d,12,202439,236,Parasite (2019),,,Drama
+movielens,recent_30d,13,356,235,Forrest Gump (1994),,,Drama
+movielens,recent_30d,14,858,226,"Godfather, The (1972)",,,Drama
+movielens,recent_30d,15,60069,223,WALL·E (2008),,,Sci-Fi
+movielens,recent_30d,16,1704,219,Good Will Hunting (1997),,,Romance
+movielens,recent_30d,17,593,217,"Silence of the Lambs, The (1991)",,,Horror
+movielens,recent_30d,18,68157,212,Inglourious Basterds (2009),,,Action
+movielens,recent_30d,19,99114,211,Django Unchained (2012),,,Drama
+movielens,recent_30d,20,134130,208,The Martian (2015),,,Adventure

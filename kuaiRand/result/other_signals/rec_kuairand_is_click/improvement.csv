@@ -1,0 +1,17 @@
+dataset,h,baseline,metric,mean_difference,ci_low,ci_high,share_users_itemcf_better
+kuairand_is_click,1,pop_all,recall,-0.000004,-0.000147,0.000162,0.018576
+kuairand_is_click,1,pop_all,ndcg,-0.000323,-0.001182,0.000529,0.019608
+kuairand_is_click,1,pop_recent,recall,-0.001166,-0.001539,-0.000823,0.043344
+kuairand_is_click,1,pop_recent,ndcg,-0.005582,-0.007120,-0.003922,0.049536
+kuairand_is_click,3,pop_all,recall,0.000066,-0.000283,0.000546,0.027864
+kuairand_is_click,3,pop_all,ndcg,-0.001620,-0.002904,-0.000419,0.028896
+kuairand_is_click,3,pop_recent,recall,-0.001096,-0.001569,-0.000503,0.029928
+kuairand_is_click,3,pop_recent,ndcg,-0.006879,-0.008503,-0.005242,0.038184
+kuairand_is_click,5,pop_all,recall,0.000042,-0.000289,0.000578,0.029928
+kuairand_is_click,5,pop_all,ndcg,-0.001836,-0.003295,-0.000447,0.031992
+kuairand_is_click,5,pop_recent,recall,-0.001120,-0.001637,-0.000554,0.028896
+kuairand_is_click,5,pop_recent,ndcg,-0.007095,-0.008789,-0.005604,0.034056
+kuairand_is_click,10,pop_all,recall,0.000064,-0.000297,0.000620,0.041280
+kuairand_is_click,10,pop_all,ndcg,-0.001902,-0.003295,-0.000512,0.044376
+kuairand_is_click,10,pop_recent,recall,-0.001098,-0.001569,-0.000479,0.031992
+kuairand_is_click,10,pop_recent,ndcg,-0.007162,-0.008912,-0.005439,0.039216

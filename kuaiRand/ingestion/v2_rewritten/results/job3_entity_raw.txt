@@ -1,0 +1,18 @@
+TIME_MAX	1652025129	2022-05-08 23:52:09 (UTC+8)
+TIME_MIN	1649340003	2022-04-07 22:00:03 (UTC+8)
+item_popularity	n=4371868	total=11756073	min=1	p25=1	median=1	p75=2	p90=5	max=585	mean=2.689	stddev=6.168	gini=0.5416
+item_popularity_at_least_1	4371868	100.00%
+item_popularity_at_least_3	907615	20.76%
+item_popularity_at_least_5	492062	11.26%
+item_popularity_at_least_10	205589	4.70%
+item_popularity_at_least_20	69577	1.59%
+item_popularity_at_least_50	11679	0.27%
+item_popularity_at_least_100	2461	0.06%
+user_history_length	n=1000	total=11756073	min=128	p25=4389	median=8348	p75=15001	p90=24558	max=127647	mean=11756.073	stddev=11942.690	gini=0.4661
+user_history_length_at_least_1	1000	100.00%
+user_history_length_at_least_3	1000	100.00%
+user_history_length_at_least_5	1000	100.00%
+user_history_length_at_least_10	1000	100.00%
+user_history_length_at_least_20	1000	100.00%
+user_history_length_at_least_50	1000	100.00%
+user_history_length_at_least_100	1000	100.00%

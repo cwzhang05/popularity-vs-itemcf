@@ -1,0 +1,15 @@
+dataset,baseline,metric,switchover_h,first_h_itemcf_mean_higher
+yelp,itemcf_group_gain,ndcg,1,1
+yelp,itemcf_group_gain,recall,1,1
+yelp,itemcf_group_vs_pop_group,ndcg,none,none
+yelp,itemcf_group_vs_pop_group,recall,none,none
+yelp,pop_all,ndcg,1,1
+yelp,pop_all,recall,1,1
+yelp,pop_checkin,ndcg,1,1
+yelp,pop_checkin,recall,1,1
+yelp,pop_group,ndcg,none,none
+yelp,pop_group,recall,none,none
+yelp,pop_recent,ndcg,1,1
+yelp,pop_recent,recall,1,1
+yelp,tips_gain,ndcg,none,3
+yelp,tips_gain,recall,none,3

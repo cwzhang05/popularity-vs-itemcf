@@ -1,0 +1,5 @@
+dataset,baseline,metric,switchover_h,first_h_itemcf_mean_higher
+amazon,pop_all,recall,never,never
+amazon,pop_all,ndcg,never,never
+amazon,pop_recent,recall,never,never
+amazon,pop_recent,ndcg,never,never

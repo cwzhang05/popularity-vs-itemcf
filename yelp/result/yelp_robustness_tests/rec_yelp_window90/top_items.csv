@@ -1,0 +1,41 @@
+dataset,list,rank,item,users,name,city,state
+yelp_window90,all_time,1,_ab50qdWOk0DdB6XOrBitw,5607,Acme Oyster House,New Orleans,LA
+yelp_window90,all_time,2,ac1AeYqs8Z4_e2X5M3if2A,5277,Oceana Grill,New Orleans,LA
+yelp_window90,all_time,3,ytynqOUb3hjKeJfRj5Tshw,5047,Reading Terminal Market,Philadelphia,PA
+yelp_window90,all_time,4,GXFMD0Z4jEVZBCsbPf4CTQ,4938,Hattie B’s Hot Chicken - Nashville,Nashville,TN
+yelp_window90,all_time,5,_C7QiQQc47AOEv4PE3Kong,3759,Commander's Palace,New Orleans,LA
+yelp_window90,all_time,6,oBNrLz4EDhiscSlbOl8uAw,3704,Ruby Slipper - New Orleans,New Orleans,LA
+yelp_window90,all_time,7,GBTPC53ZrG1ZBY3DT8Mbcw,3480,Luke,New Orleans,LA
+yelp_window90,all_time,8,6a4gLLFSgr-Q6CZXDLzBGQ,3380,Cochon,New Orleans,LA
+yelp_window90,all_time,9,I_3LMZ_1m2mzR0oLIOePIg,3353,Pappy's Smokehouse,Saint Louis,MO
+yelp_window90,all_time,10,gTC8IQ_i8zXytWSly3Ttvg,3314,Cochon Butcher,New Orleans,LA
+yelp_window90,all_time,11,VQcCL9PiNL_wkGf-uF3fjg,3262,Royal House,New Orleans,LA
+yelp_window90,all_time,12,yPSejq3_erxo9zdVYTBnZA,3168,Los Agaves,Santa Barbara,CA
+yelp_window90,all_time,13,1b5mnK8bMnnju_cvU65GqQ,2912,Biscuit Love: Gulch,Nashville,TN
+yelp_window90,all_time,14,VVH6k9-ycttH3TV_lk5WfQ,2748,Willie Mae's Scotch House,New Orleans,LA
+yelp_window90,all_time,15,VaO-VW3e1kARkU9bP1E7Fw,2741,Felix's Restaurant & Oyster Bar,New Orleans,LA
+yelp_window90,all_time,16,iSRTaT9WngzB8JJ2YKJUig,2695,Mother's Restaurant,New Orleans,LA
+yelp_window90,all_time,17,ctHjyadbDQAtUFfkcAFEHw,2624,Zahav,Philadelphia,PA
+yelp_window90,all_time,18,qb28j-FNX1_6xm7u372TZA,2528,Gumbo Shop,New Orleans,LA
+yelp_window90,all_time,19,QHWYlmVbLC3K6eglWoHVvA,2378,Datz,Tampa,FL
+yelp_window90,all_time,20,6ajnOk0GcY9xbb5Ocaw8Gw,2289,Barbuzzo,Philadelphia,PA
+yelp_window90,recent_90d,1,ac1AeYqs8Z4_e2X5M3if2A,142,Oceana Grill,New Orleans,LA
+yelp_window90,recent_90d,2,SJIQFKTW6uUsOo29w9IHxw,111,Mambo's,New Orleans,LA
+yelp_window90,recent_90d,3,GXFMD0Z4jEVZBCsbPf4CTQ,86,Hattie B’s Hot Chicken - Nashville,Nashville,TN
+yelp_window90,recent_90d,4,skY6r8WAkYqpV7_TxNm23w,83,Boathouse at Hendry's Beach,Santa Barbara,CA
+yelp_window90,recent_90d,5,1b5mnK8bMnnju_cvU65GqQ,77,Biscuit Love: Gulch,Nashville,TN
+yelp_window90,recent_90d,6,L5LLN0RafiV1Z9cddzvuCw,68,Ulele,Tampa,FL
+yelp_window90,recent_90d,7,oBNrLz4EDhiscSlbOl8uAw,66,Ruby Slipper - New Orleans,New Orleans,LA
+yelp_window90,recent_90d,8,RQAF6a0akMiot5lZZnMNNw,65,Dalessandro’s Steaks & Hoagies,Philadelphia,PA
+yelp_window90,recent_90d,9,SZU9c8V2GuREDN5KgyHFJw,65,Santa Barbara Shellfish Company,Santa Barbara,CA
+yelp_window90,recent_90d,10,FEXhWNCMkv22qG04E83Qjg,63,Café Du Monde,New Orleans,LA
+yelp_window90,recent_90d,11,aBRWomTQ6VdjP4kcFY161A,61,Leviathan Bakehouse,Indianapolis,IN
+yelp_window90,recent_90d,12,yPSejq3_erxo9zdVYTBnZA,60,Los Agaves,Santa Barbara,CA
+yelp_window90,recent_90d,13,4OLzI9PLO01aU264zh_c3w,58,Crazy D's Hot Chicken,Reno,NV
+yelp_window90,recent_90d,14,FEBwxZMEpxRwVXx9Fm0XZw,56,Chad's,Santa Barbara,CA
+yelp_window90,recent_90d,15,xlMQBBt9wrtahdqiRDcVSg,56,The Stillery,Nashville,TN
+yelp_window90,recent_90d,16,_zzNQl6ImFw_B64cSdaoGA,55,Seabreeze Island Grill,Redington Shores,FL
+yelp_window90,recent_90d,17,KSYONgGtrK0nKXfroB-bwg,52,Loquita,Santa Barbara,CA
+yelp_window90,recent_90d,18,L1TzHZ8OXfVXTfyzidstzg,52,Snooze An AM Eatery,Tucson,AZ
+yelp_window90,recent_90d,19,_ab50qdWOk0DdB6XOrBitw,52,Acme Oyster House,New Orleans,LA
+yelp_window90,recent_90d,20,nYPzsOjvida-ne7swSPHpA,52,Santo Mezcal,Santa Barbara,CA

@@ -1,0 +1,41 @@
+dataset,list,rank,item,users,name,city,state
+yelp_split80,all_time,1,_ab50qdWOk0DdB6XOrBitw,5193,Acme Oyster House,New Orleans,LA
+yelp_split80,all_time,2,ytynqOUb3hjKeJfRj5Tshw,4746,Reading Terminal Market,Philadelphia,PA
+yelp_split80,all_time,3,ac1AeYqs8Z4_e2X5M3if2A,4613,Oceana Grill,New Orleans,LA
+yelp_split80,all_time,4,GXFMD0Z4jEVZBCsbPf4CTQ,4460,Hattie B’s Hot Chicken - Nashville,Nashville,TN
+yelp_split80,all_time,5,_C7QiQQc47AOEv4PE3Kong,3498,Commander's Palace,New Orleans,LA
+yelp_split80,all_time,6,GBTPC53ZrG1ZBY3DT8Mbcw,3319,Luke,New Orleans,LA
+yelp_split80,all_time,7,oBNrLz4EDhiscSlbOl8uAw,3303,Ruby Slipper - New Orleans,New Orleans,LA
+yelp_split80,all_time,8,6a4gLLFSgr-Q6CZXDLzBGQ,3170,Cochon,New Orleans,LA
+yelp_split80,all_time,9,I_3LMZ_1m2mzR0oLIOePIg,3164,Pappy's Smokehouse,Saint Louis,MO
+yelp_split80,all_time,10,gTC8IQ_i8zXytWSly3Ttvg,3130,Cochon Butcher,New Orleans,LA
+yelp_split80,all_time,11,VQcCL9PiNL_wkGf-uF3fjg,3023,Royal House,New Orleans,LA
+yelp_split80,all_time,12,yPSejq3_erxo9zdVYTBnZA,2941,Los Agaves,Santa Barbara,CA
+yelp_split80,all_time,13,1b5mnK8bMnnju_cvU65GqQ,2576,Biscuit Love: Gulch,Nashville,TN
+yelp_split80,all_time,14,VaO-VW3e1kARkU9bP1E7Fw,2556,Felix's Restaurant & Oyster Bar,New Orleans,LA
+yelp_split80,all_time,15,iSRTaT9WngzB8JJ2YKJUig,2530,Mother's Restaurant,New Orleans,LA
+yelp_split80,all_time,16,ctHjyadbDQAtUFfkcAFEHw,2465,Zahav,Philadelphia,PA
+yelp_split80,all_time,17,VVH6k9-ycttH3TV_lk5WfQ,2451,Willie Mae's Scotch House,New Orleans,LA
+yelp_split80,all_time,18,qb28j-FNX1_6xm7u372TZA,2341,Gumbo Shop,New Orleans,LA
+yelp_split80,all_time,19,QHWYlmVbLC3K6eglWoHVvA,2176,Datz,Tampa,FL
+yelp_split80,all_time,20,6ajnOk0GcY9xbb5Ocaw8Gw,2158,Barbuzzo,Philadelphia,PA
+yelp_split80,recent_30d,1,ac1AeYqs8Z4_e2X5M3if2A,102,Oceana Grill,New Orleans,LA
+yelp_split80,recent_30d,2,GXFMD0Z4jEVZBCsbPf4CTQ,66,Hattie B’s Hot Chicken - Nashville,Nashville,TN
+yelp_split80,recent_30d,3,oBNrLz4EDhiscSlbOl8uAw,65,Ruby Slipper - New Orleans,New Orleans,LA
+yelp_split80,recent_30d,4,1b5mnK8bMnnju_cvU65GqQ,56,Biscuit Love: Gulch,Nashville,TN
+yelp_split80,recent_30d,5,_ab50qdWOk0DdB6XOrBitw,51,Acme Oyster House,New Orleans,LA
+yelp_split80,recent_30d,6,3iUCCf1FWmjlFbGYvBgf9w,48,Martin's Bar-B-Que Joint,Nashville,TN
+yelp_split80,recent_30d,7,hfbZ97Te3T4jeWN6GgsGrQ,46,Willa Jean,New Orleans,LA
+yelp_split80,recent_30d,8,UFCN0bYdHroPKu6KV5CJqg,42,The Eagle,Indianapolis,IN
+yelp_split80,recent_30d,9,ctHjyadbDQAtUFfkcAFEHw,42,Zahav,Philadelphia,PA
+yelp_split80,recent_30d,10,xlMQBBt9wrtahdqiRDcVSg,41,The Stillery,Nashville,TN
+yelp_split80,recent_30d,11,RQAF6a0akMiot5lZZnMNNw,39,Dalessandro’s Steaks & Hoagies,Philadelphia,PA
+yelp_split80,recent_30d,12,SJIQFKTW6uUsOo29w9IHxw,39,Mambo's,New Orleans,LA
+yelp_split80,recent_30d,13,VVH6k9-ycttH3TV_lk5WfQ,39,Willie Mae's Scotch House,New Orleans,LA
+yelp_split80,recent_30d,14,vUrTGX_7HxqeoQ_6QCVz6g,38,Suraya,Philadelphia,PA
+yelp_split80,recent_30d,15,1vPSY4EA-fTRIZYz1Ruzow,37,K'Far Cafe,Philadelphia,PA
+yelp_split80,recent_30d,16,VQcCL9PiNL_wkGf-uF3fjg,36,Royal House,New Orleans,LA
+yelp_split80,recent_30d,17,ytynqOUb3hjKeJfRj5Tshw,36,Reading Terminal Market,Philadelphia,PA
+yelp_split80,recent_30d,18,2OXCAbz3x_MrQSYj1zarIA,34,Pinewood Social,Nashville,TN
+yelp_split80,recent_30d,19,en9sRChY9wYY9DoRioodNg,34,Baby's,Indianapolis,IN
+yelp_split80,recent_30d,20,iksVwRfpWymIUUFqw0tXpw,34,Chubby Cattle,Philadelphia,PA

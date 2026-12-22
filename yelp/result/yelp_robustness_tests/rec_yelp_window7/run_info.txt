@@ -1,0 +1,7 @@
+dataset=yelp
+run=yelp_window7
+split=0.9
+recent_days=7
+min_train=10
+hs=1,3,5,10
+time_unit=s
