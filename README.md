@@ -9,7 +9,7 @@ Many users of a recommender system have only a few recorded interactions. This p
 needs before item-based collaborative filtering (ItemCF) beats simply recommending popular items. Four public datasets
 are profiled and cleaned with Java MapReduce and evaluated under shared rules with MapReduce, Trino and Python.
 
-- Final report: [English](docs/Final_Report.docx) · [Chinese translation](docs/Final_Report_zh.docx)
+- Final report: [PDF](docs/Final_Report.pdf) · [Word](docs/Final_Report.docx) · [Chinese translation](docs/Final_Report_zh.docx)
 - [Project proposal](docs/Project_Proposal.docx)
 
 ## Contribution
